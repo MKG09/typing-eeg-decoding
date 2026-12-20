@@ -57,8 +57,8 @@ Outputs are stripped from the committed notebooks.
 | Table 4 and Figure 7, model comparison | 02 |
 | Figure 8, share of the letter score explained by hand | 02 |
 | Figure 9, evaluation schemes | 02 |
-| Per-letter performance (revision) | 04 |
-| Matched posterior vs sensorimotor contrast (revision) | 04 |
+| Table 7, per-letter performance (revision) | 04 |
+| Table 6, matched posterior vs sensorimotor contrast (revision) | 04 |
 
 ## Method in brief
 
